@@ -1,5 +1,5 @@
 # Welcome to the TimVer wiki! [![TV](https://github.com/Timthreetwelve/TimVer/assets/43152358/a2a8f619-e0bc-4b58-8a9e-973047bdab7d)]() 
-## All the information that _Winver_ provides and more!
+**_All the information that Winver provides and more!_**
 
 Thanks for taking an interest in TimVer! There will be more content here soon. 🕝 
 
