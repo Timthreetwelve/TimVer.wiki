@@ -1,6 +1,3 @@
-### Welcome to the TimVer wiki!
-
-
 Thanks for taking an interest in TimVer! There will be more content here soon. 🕝 
 
 
