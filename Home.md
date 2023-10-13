@@ -1,7 +1,6 @@
-## Welcome to the TimVer wiki!
+# Welcome to the TimVer wiki! [![TV](https://github.com/Timthreetwelve/TimVer/assets/43152358/a2a8f619-e0bc-4b58-8a9e-973047bdab7d)]() 
 
 Thanks for taking an interest in TimVer! There will be more content here soon. 🕝 
-
 
 
 Would you like to help make Windows Update Viewer useful to more people around the world? [Contribute a translation](https://github.com/Timthreetwelve/WUView/wiki/Contribute-a-Translation). ✍️
