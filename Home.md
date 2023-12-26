@@ -9,7 +9,7 @@ Over time additional information has been added to TimVer and it has become mult
 
 TimVer displays _basic information_ about Windows and the hardware it's running on. To reduce startup time, most information is gathered only when it is needed. TimVer is not meant to replace other system information like Speccy, HWiNFO, Sysinternals, or msinfo32. It doesn't display the depth of information that those utilities do. If you just need to know basic info like the Windows build number, how much memory is installed or the size of a disk drive, then TimVer can do that for you! Need to copy the Windows build number? Simply right-click on it! In fact, right-clicking on almost any of the information displayed will copy it to the clipboard!
 -->
-Check out the [readme file](https://github.com/Timthreetwelve/TimVer/blob/99016f4143f882ed4962dbda3b68a9823f7b8349/TimVer/Readme.txt) for more information on what information can be displayed. 
+Check out the [Pages](https://github.com/Timthreetwelve/TimVer/wiki/The-Pages) topic for more information on what information can be displayed. 
 
 Do you have a few minutes to spare to help make TimVer useful to more people around the world? Please consider [contributing a translation](https://github.com/Timthreetwelve/TimVer/wiki/Contribute-a-Translation). ✍️
 
