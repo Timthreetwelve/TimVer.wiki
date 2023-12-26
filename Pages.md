@@ -18,10 +18,11 @@ Data collection for physical drives can take significantly longer than collectin
 Drive size can be displayed in either GB (1000^3 bytes) or GiB (1024^3 bytes). This can be switched via Settings -> Disk Drive Settings.
 
 ### Logical Drives
-The Logical Drives tab shows
+The Logical Drives tab shows the drive name (letter), label, type, format, size, amount of free space in bytes and as a percentage. Displaying two of the  columns, type and format, can be toggled. These options, as well as options for selecting which drives are displayed are available in Settings -> Disk Drive Settings -> Logical Drive Options. 
 
 ### Physical Drives
 The Physical Drives tab shows
+Settings -> Disk Drive Settings -> Physical Drive Options. 
 
 ## Graphics (Video) Information
 
