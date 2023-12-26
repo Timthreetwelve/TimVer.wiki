@@ -1,6 +1,6 @@
 # The TimVer Pages
 
-Use the navigation menu located on the left side to navigate to the various pages in TimVer.
+Use the navigation bar located on the left side to navigate to the various pages in TimVer.
 
 ## Windows Information
 The Windows Info page shows Windows operating system information including the OS edition, version, build number, branch, architecture, installation date, Windows folder, and temp folder. 
@@ -42,10 +42,25 @@ The Environment page shows the current environmental variables. The Filter box a
 The Build History page shows historical information from the previous times TimVer was run. This can be used to compare build numbers before and after running Windows Update. Only one history record will be recorded per build number. 
 
 > [!tip]
-> Build history is optional. It can be enabled or disabled in Settings -> Application Settings -> Keep build history. If disabled, it will not appear on the Navigation menu.
+> Build history is optional. It can be enabled or disabled in Settings -> Application Settings -> Keep build history. If disabled, it will not appear on the Navigation bar.
 
 ## Settings
-There are four sections on the settings page.
+There are four sections on the settings page. Sections can be expanded by clicking on the title or the chevron on the right.
+
+### Application Settings
+This section allows setting the initial page, history options, show user and organization name, and control log verbosity. 
+
+### Disk Drive Settings
+This section has options for the display of disk drives. See the [Drive Information](https://github.com/Timthreetwelve/TimVer/wiki/Pages#drive-information) section above.
+
+### UI Settings
+This section has options for the theme, UI size, accent color, row height, window start position, keep on top, and an option to show/hide Exit in the navigation bar.
+
+### Language
+This section allows the language used in the user interface to be changed to one of the defined languages. Note that changing the language will cause WUView to restart immediately. 
+
+> [!tip]
+> There is also an option to enable language testing. See the [Testing a Language File](https://github.com/Timthreetwelve/TimVer/wiki/Testing-a-Language-File) topic for more information.
 
 ## About
 The About page shows information about the app such as the version number and has a link to the GitHub repository. There is also a link to the readme file. You can also check for new releases of this application by clicking the link at the bottom of the About page. At the bottom of the About page there is a scrollable list of the people that contributed a translation.
