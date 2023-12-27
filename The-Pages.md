@@ -1,3 +1,4 @@
+## Navigation
 > [!tip]
 > Use the navigation bar located on the left side to navigate to the various pages in TimVer.
 
