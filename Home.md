@@ -11,6 +11,8 @@ If you just need to know basic info like the Windows build number, how much memo
 Check out the [Pages](https://github.com/Timthreetwelve/TimVer/wiki/The-Pages) topic for more information on what information can be displayed. 
 
 
-Do you have a few minutes to spare to help make TimVer useful? Please consider [contributing a translation](https://github.com/Timthreetwelve/TimVer/wiki/Contribute-a-Translation). ✍️
+Do you have a few minutes to spare to help make TimVer useful? Please consider [contributing a translation](https://github.com/Timthreetwelve/TimVer/wiki/Contribute-a-Translation).
+
+***
 
 You can download the latest release from the [releases page](https://github.com/Timthreetwelve/TimVer/releases). 
