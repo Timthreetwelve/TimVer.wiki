@@ -1,6 +1,5 @@
-# The TimVer Pages
-
-Use the navigation bar located on the left side to navigate to the various pages in TimVer.
+> [!tip]
+> Use the navigation bar located on the left side to navigate to the various pages in TimVer.
 
 ## Windows Information
 The Windows Info page shows Windows operating system information including the OS edition, version, build number, branch, architecture, installation date, Windows folder, and temp folder. 
