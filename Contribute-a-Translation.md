@@ -2,11 +2,11 @@
 |Language|Code|Version Added|
 |:-------|:--:|:-----------:|
 |English|en-US|n/a|
-|English|en-GB|0.8.4|
-|Italian|it-IT|0.8.4|
-|Dutch|nl-NL|0.8.4|
-|Slovak|sk-SK|0.8.4|
-|Spanish|es-ES|0.8.4|
+|English|en-GB|0.8.5|
+|Italian|it-IT|0.8.5|
+|Dutch|nl-NL|0.8.5|
+|Slovak|sk-SK|0.8.5|
+|Spanish|es-ES|0.8.5|
 |_Your Language_|?|?|
 ***
 
