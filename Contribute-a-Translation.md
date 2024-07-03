@@ -7,6 +7,7 @@
 |Dutch|nl-NL|0.8.5|
 |Slovak|sk-SK|0.8.5|
 |Spanish|es-ES|0.8.5|
+|Korean|ko-KR|0.9.2|
 |_Your Language_|?|?|
 ***
 
